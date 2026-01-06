@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-sans; }
+
+/* Minimal loader styles */
+.system-loader {
+  @apply fixed inset-0 flex items-center justify-center bg-white dark:bg-[#0b1220] text-slate-900 dark:text-white z-50;
+}
+
+/* HUD panel glass style (semi-transparent as requested) */
+.hud-panel {
+  background-color: rgba(255,255,255,0.85);
+  backdrop-filter: blur(6px);
+}
+/* Dark mode variant */
+@media (prefers-color-scheme: dark) {
+  .hud-panel { background-color: rgba(8,20,30,0.75); }
+}
+/* Make HUD more opaque on small screens for readability */
+@media (max-width: 640px) {
+  .hud-panel { background-color: rgba(255,255,255,0.95); }
+  @media (prefers-color-scheme: dark) { .hud-panel { background-color: rgba(8,20,30,0.9); } }
+}

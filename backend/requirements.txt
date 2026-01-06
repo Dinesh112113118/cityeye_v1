@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+websockets
+python-multipart
+numpy
+psycopg2-binary
+python-dotenv
+# Crowd Analysis
+opencv-python
+torch
+torchvision
+ultralytics
+requests
